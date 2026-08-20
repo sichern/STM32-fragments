@@ -1,2 +1,4 @@
 # STM32-fragments
-Code fragments for STM32 microcontrollers
+STM32 + CMSIS
+
+Фрагменты кодов для работы с периферией микроконтроллеров STM32
